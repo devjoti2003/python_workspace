@@ -83,4 +83,10 @@ git clone https://whatever_url_you_have .
 
 This will clone the repository in the current directory. Now it's a good practice to check if the remote URL is setup (refer [Check Remote URL](#check-remote-url))
 
+Now that the directory is set up, let's fetch the latest changes from the remote repository:
+
+```bash
+git pull origin main
+```
+
 And that's it. The workspace should be set up. To sync changes, refer [Git Sync](#git-sync) again.
